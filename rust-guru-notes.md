@@ -89,7 +89,7 @@
 - https://medium.com/@edwardpku/being-an-intermediate-rust-programmer-in-one-day-37283bb1b0b0?from=timeline&isappinstalled=0
 - ECS
 - https://blog.rust-lang.org/2018/12/21/Procedural-Macros-in-Rust-2018.html
-- https://rust-lang-nursery.github.io/api-guidelines/documentation.html
+- https://rust-lang.github.io/api-guidelines/documentation.html
 - https://rust-random.github.io/book/
 - https://www.breakdown-notes.com/make/load/rust_cs_canvas/true
 * criterion
@@ -209,7 +209,7 @@
 * Path::display()
 - tip: be curious about the crates scrolling by when you compile
 - where to find the answers to common questions?
-  - https://rust-lang-nursery.github.io/api-guidelines/documentation.html#documentation
+  - https://rust-lang.github.io/api-guidelines/documentation.html#documentation
   - cargo env vars
 - qualify function calls, fs::read_dir_all
 - fs_extra
